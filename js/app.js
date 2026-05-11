@@ -27,6 +27,18 @@ function openVeille(id) {
 
 function closeVeille() { goTo('veille'); }
 
+// ── PROJETS DÉTAIL ──
+function openProjet(id) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + id).classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  document.querySelectorAll('.sticky-nav a').forEach(a => {
+    a.classList.toggle('on', a.getAttribute('data-target') === 'projets');
+  });
+}
+
+function closeProjet() { goTo('projets'); }
+
 // ── BARRES ──
 function animateBars() {
   setTimeout(() => {
@@ -70,7 +82,6 @@ function envoi() {
   const e = document.getElementById('fe').value.trim();
   const s = document.getElementById('fs').value.trim();
   const m = document.getElementById('fm').value.trim();
-  if (!n || !e || !m) { alert('Merci de remplir les champs obligatoires.'); return; }
   window.location.href = `mailto:aissa.jdaini.pro@gmail.com?subject=${encodeURIComponent(s || 'Contact Portfolio')}&body=${encodeURIComponent('De : ' + n + ' (' + e + ')\n\n' + m)}`;
   document.getElementById('ok').style.display = 'block';
 }
