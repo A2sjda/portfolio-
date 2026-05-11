@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Aissa Jdaini | BTS SIO SLAM</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="sticky-nav">
+  <span class="nav-dot"></span>
+  <a onclick="goTo('accueil')" class="on" data-target="accueil">Accueil</a>
+  <a onclick="goTo('profil')" data-target="profil">Profil</a>
+  <a onclick="goTo('parcours')" data-target="parcours">Parcours</a>
+  <a onclick="goTo('competences')" data-target="competences">Compétences</a>
+  <a onclick="goTo('projets')" data-target="projets">Projets</a>
+  <a onclick="goTo('veille')" data-target="veille">Veille</a>
+  <a onclick="goTo('contact')" data-target="contact">Contact</a>
+</nav>
+
+<!-- ══════════════════════════
+     PAGE PRINCIPALE
+══════════════════════════ -->
+<div class="page active" id="mainPage">
+
+  <!-- ACCUEIL -->
+  <section id="accueil">
+    <div class="hero-badge"><span class="nav-dot"></span>BTS SIO · Option SLAM · 2025</div>
+    <h1 class="hero-name">Aissa<br><span class="accent">Jdaini</span></h1>
+    <p class="hero-sub">Étudiant en 2ème année de BTS SIO option SLAM, passionné par le développement logiciel et les nouvelles technologies.</p>
+    <div class="hero-btns">
+      <button class="btn-dark" onclick="goTo('projets')">Voir mes projets</button>
+      <button class="btn-ghost" onclick="goTo('contact')">Me contacter</button>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><p>1</p><span>Projet</span></div>
+      <div class="stat"><p>1</p><span>Stage</span></div>
+      <div class="stat"><p>2</p><span>Veilles</span></div>
+    </div>
+  </section>
+
+  <!-- PROFIL -->
+  <section id="profil">
+    <div class="sec-label">01 — À propos</div>
+    <h2>Mon <span class="accent">Profil</span></h2>
+    <p class="muted" style="margin-bottom:2rem">Qui suis-je ? Mon profil et mes points forts.</p>
+    <div class="profil-grid">
+      <div class="pcard">
+        <div class="pcard-top">
+          <div class="avatar">AJ</div>
+          <div class="pcard-name">Aissa Jdaini</div>
+          <div class="pcard-role">Étudiant BTS SIO — SLAM</div>
+        </div>
+        <div class="pcard-body">
+          <div class="info-r"><span class="lbl">Filière</span><span class="val">BTS SIO — SLAM</span></div>
+          <div class="info-r"><span class="lbl">Promotion</span><span class="val">2023 – 2025</span></div>
+          <div class="info-r"><span class="lbl">Localisation</span><span class="val">Île-de-France</span></div>
+          <div class="info-r"><span class="lbl">Email</span><span class="val">aissa.jdaini.pro@gmail.com</span></div>
+        </div>
+        <div class="tags-wrap">
+          <span class="tg">Rigueur</span><span class="tg">Autonomie</span><span class="tg">Curiosité</span><span class="tg">Équipe</span>
+        </div>
+      </div>
+      <div>
+        <div class="block">
+          <div class="block-h">À propos de moi</div>
+          <p class="about-txt">Passionné par l'informatique, j'ai obtenu mon baccalauréat STI2D au lycée Louis Jouvet avant de me diriger vers le BTS SIO option SLAM. Je suis actuellement en 2ème année et j'ai acquis des compétences solides en développement web, gestion de bases de données et sécurisation d'applications.</p>
+          <p class="about-txt" style="margin-top:.75rem">Curieux et rigoureux, j'aime coder des projets concrets et me maintenir en veille sur les dernières technologies.</p>
+        </div>
+        <div class="block">
+          <div class="block-h">Centres d'intérêt</div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+            <div style="font-size:13px;color:#9090a8">💻 Développement web</div>
+            <div style="font-size:13px;color:#9090a8">🔐 Cybersécurité</div>
+            <div style="font-size:13px;color:#9090a8">🎮 Jeux vidéo / Game dev</div>
+            <div style="font-size:13px;color:#9090a8">🔍 Veille techno</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARCOURS -->
+  <section id="parcours">
+    <div class="sec-label">02 — Historique</div>
+    <h2>Mon <span class="accent">Parcours</span></h2>
+    <p class="muted" style="margin-bottom:2rem">Ma formation académique et mon expérience en entreprise.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem">
+      <div class="block" style="margin-bottom:0">
+        <div class="block-h">Formation</div>
+        <div class="tl">
+          <div class="tl-i">
+            <div class="tl-yr">2023 – 2025</div>
+            <div class="tl-t">BTS SIO — Option SLAM</div>
+            <div class="tl-pl">Île-de-France</div>
+            <div class="tl-d">Solutions Logicielles et Applications Métier. Développement web, bases de données, cybersécurité, réseaux.</div>
+          </div>
+          <div class="tl-i">
+            <div class="tl-yr">Avant 2023</div>
+            <div class="tl-t">Baccalauréat STI2D</div>
+            <div class="tl-pl">Lycée Louis Jouvet</div>
+            <div class="tl-d">Sciences et Technologies de l'Industrie et du Développement Durable. Obtention du baccalauréat.</div>
+          </div>
+        </div>
+      </div>
+      <div class="block" style="margin-bottom:0">
+        <div class="block-h">Stage — TechElec Solutions</div>
+        <div class="tl">
+          <div class="tl-i">
+            <div class="tl-yr">Stage · 2 mois</div>
+            <div class="tl-t">Développeur web / Maintenance</div>
+            <div class="tl-pl">TechElec Solutions — Composants électroniques</div>
+            <div class="tl-d">Maintenance et amélioration du site e-commerce de l'entreprise.</div>
+          </div>
+        </div>
+        <div class="mission-grid">
+          <div class="mission-item">Correction de bugs PHP/SQL</div>
+          <div class="mission-item">Optimisation (5s → 2,5s)</div>
+          <div class="mission-item">Maintenance MySQL</div>
+          <div class="mission-item">Sécurisation injections SQL</div>
+        </div>
+        <div style="margin-top:1rem">
+          <div class="result-row">Temps de chargement réduit de 5s à 2,5s</div>
+          <div class="result-row">Sécurisation avec password_verify() et PDO</div>
+          <div class="result-row">Base de données optimisée (index SQL)</div>
+        </div>
+        <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:5px">
+          <span class="a-tag">PHP</span><span class="a-tag">MySQL</span><span class="a-tag">HTML/CSS</span><span class="ptag">Apache</span><span class="ptag">Linux</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section id="competences">
+    <div class="sec-label">03 — Savoir-faire</div>
+    <h2>Mes <span class="accent">Compétences</span></h2>
+    <p class="muted" style="margin-bottom:2rem">Langages, frameworks et outils maîtrisés.</p>
+    <div class="skills-grid">
+      <div class="sk-card">
+        <div class="sk-cat">Développement web</div>
+        <div class="sk-list">
+          <div class="sk-row"><span class="sk-nm">HTML / CSS</span><div class="sk-bar"><div class="sk-fill red" data-w="85%"></div></div><span class="sk-pct">85%</span></div>
+          <div class="sk-row"><span class="sk-nm">JavaScript</span><div class="sk-bar"><div class="sk-fill red" data-w="70%"></div></div><span class="sk-pct">70%</span></div>
+          <div class="sk-row"><span class="sk-nm">PHP</span><div class="sk-bar"><div class="sk-fill red" data-w="70%"></div></div><span class="sk-pct">70%</span></div>
+        </div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-cat">Programmation</div>
+        <div class="sk-list">
+          <div class="sk-row"><span class="sk-nm">C</span><div class="sk-bar"><div class="sk-fill" data-w="75%"></div></div><span class="sk-pct">75%</span></div>
+          <div class="sk-row"><span class="sk-nm">Python</span><div class="sk-bar"><div class="sk-fill" data-w="65%"></div></div><span class="sk-pct">65%</span></div>
+          <div class="sk-row"><span class="sk-nm">Java</span><div class="sk-bar"><div class="sk-fill" data-w="55%"></div></div><span class="sk-pct">55%</span></div>
+        </div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-cat">Bases de données</div>
+        <div class="sk-list">
+          <div class="sk-row"><span class="sk-nm">MySQL</span><div class="sk-bar"><div class="sk-fill blue" data-w="75%"></div></div><span class="sk-pct">75%</span></div>
+          <div class="sk-row"><span class="sk-nm">SQL / PDO</span><div class="sk-bar"><div class="sk-fill blue" data-w="72%"></div></div><span class="sk-pct">72%</span></div>
+          <div class="sk-row"><span class="sk-nm">Merise / MCD</span><div class="sk-bar"><div class="sk-fill blue" data-w="65%"></div></div><span class="sk-pct">65%</span></div>
+        </div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-cat">Réseaux & systèmes</div>
+        <div class="sk-list">
+          <div class="sk-row"><span class="sk-nm">Linux</span><div class="sk-bar"><div class="sk-fill" data-w="65%"></div></div><span class="sk-pct">65%</span></div>
+          <div class="sk-row"><span class="sk-nm">Serveur Apache</span><div class="sk-bar"><div class="sk-fill" data-w="60%"></div></div><span class="sk-pct">60%</span></div>
+          <div class="sk-row"><span class="sk-nm">TCP/IP</span><div class="sk-bar"><div class="sk-fill" data-w="60%"></div></div><span class="sk-pct">60%</span></div>
+        </div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-cat">Sécurité web</div>
+        <div class="sk-list">
+          <div class="sk-row"><span class="sk-nm">Anti-injections SQL</span><div class="sk-bar"><div class="sk-fill red" data-w="70%"></div></div><span class="sk-pct">70%</span></div>
+          <div class="sk-row"><span class="sk-nm">Droits Linux</span><div class="sk-bar"><div class="sk-fill red" data-w="65%"></div></div><span class="sk-pct">65%</span></div>
+          <div class="sk-row"><span class="sk-nm">Logs Apache</span><div class="sk-bar"><div class="sk-fill red" data-w="60%"></div></div><span class="sk-pct">60%</span></div>
+        </div>
+      </div>
+      <div class="sk-card">
+        <div class="sk-cat">Outils</div>
+        <div class="sk-list">
+          <div class="sk-row"><span class="sk-nm">Git / GitHub</span><div class="sk-bar"><div class="sk-fill" data-w="80%"></div></div><span class="sk-pct">80%</span></div>
+          <div class="sk-row"><span class="sk-nm">VS Code</span><div class="sk-bar"><div class="sk-fill" data-w="85%"></div></div><span class="sk-pct">85%</span></div>
+          <div class="sk-row"><span class="sk-nm">phpMyAdmin</span><div class="sk-bar"><div class="sk-fill" data-w="70%"></div></div><span class="sk-pct">70%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projets">
+    <div class="sec-label">04 — Réalisations</div>
+    <h2>Mes <span class="accent">Projets</span></h2>
+    <p class="muted" style="margin-bottom:2rem">Projets réalisés au cours de ma formation BTS SIO.</p>
+    <div class="proj-list">
+      <div class="proj-card">
+        <div class="proj-thumb"><span class="proj-num">01</span><span class="proj-ico">🐍</span></div>
+        <div class="proj-body">
+          <div class="proj-t">Mini jeu Snake</div>
+          <div class="proj-d">Développement d'un mini jeu Snake en langage C. Gestion des déplacements, collisions et score.</div>
+          <div class="proj-footer">
+            <div class="proj-tags"><span class="a-tag">C</span><span class="ptag">Algorithmique</span><span class="ptag">Jeu vidéo</span></div>
+            <a href="https://shorturl.at/zbdrD" target="_blank" style="color:#D85A30;text-decoration:none;font-size:12px;font-weight:600">GitHub →</a>
+          </div>
+        </div>
+      </div>
+      <div class="proj-card" style="opacity:.4">
+        <div class="proj-thumb"><span class="proj-num">02</span><span class="proj-ico">⏳</span></div>
+        <div class="proj-body"><div class="proj-t">Projet 2 — À venir</div><div class="proj-d" style="font-style:italic">Ce projet sera ajouté prochainement.</div><div class="proj-footer"><div class="proj-tags"><span class="ptag">À compléter</span></div></div></div>
+      </div>
+      <div class="proj-card" style="opacity:.4">
+        <div class="proj-thumb"><span class="proj-num">03</span><span class="proj-ico">⏳</span></div>
+        <div class="proj-body"><div class="proj-t">Projet 3 — À venir</div><div class="proj-d" style="font-style:italic">Ce projet sera ajouté prochainement.</div><div class="proj-footer"><div class="proj-tags"><span class="ptag">À compléter</span></div></div></div>
+      </div>
+      <div class="proj-card" style="opacity:.4">
+        <div class="proj-thumb"><span class="proj-num">04</span><span class="proj-ico">⏳</span></div>
+        <div class="proj-body"><div class="proj-t">Projet 4 — À venir</div><div class="proj-d" style="font-style:italic">Ce projet sera ajouté prochainement.</div><div class="proj-footer"><div class="proj-tags"><span class="ptag">À compléter</span></div></div></div>
+      </div>
+      <div class="proj-card" style="opacity:.4">
+        <div class="proj-thumb"><span class="proj-num">05</span><span class="proj-ico">⏳</span></div>
+        <div class="proj-body"><div class="proj-t">Projet 5 — À venir</div><div class="proj-d" style="font-style:italic">Ce projet sera ajouté prochainement.</div><div class="proj-footer"><div class="proj-tags"><span class="ptag">À compléter</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VEILLE -->
+  <section id="veille">
+    <div class="sec-label">05 — Veille techno</div>
+    <h2>Veille <span class="accent">Technologique</span></h2>
+    <p class="muted" style="margin-bottom:2rem">Cliquez sur un sujet pour accéder au détail complet.</p>
+    <div class="veille-grid">
+
+      <div class="veille-card" onclick="openVeille('frameworks')">
+        <div class="veille-card-top">
+          <div class="veille-ico" style="background:rgba(255,180,50,0.12);">⚡</div>
+          <div>
+            <div class="veille-num">Veille n°1 · Développement web</div>
+            <div class="veille-title">L'essor des frameworks JavaScript</div>
+          </div>
+        </div>
+        <p class="veille-desc">React, Vue.js, Angular… Les frameworks JS ont révolutionné le développement web. Pourquoi sont-ils devenus incontournables pour tout développeur SLAM ?</p>
+        <div class="veille-footer">
+          <div class="veille-tags-mini">
+            <span class="a-tag">React</span><span class="a-tag">Vue.js</span><span class="ptag">Angular</span>
+          </div>
+          <span class="veille-cta">Lire la veille →</span>
+        </div>
+      </div>
+
+      <div class="veille-card" onclick="openVeille('ia')">
+        <div class="veille-card-top">
+          <div class="veille-ico" style="background:rgba(130,80,220,0.15);">🤖</div>
+          <div>
+            <div class="veille-num">Veille n°2 · Intelligence Artificielle</div>
+            <div class="veille-title">L'IA dans le développement logiciel</div>
+          </div>
+        </div>
+        <p class="veille-desc">GitHub Copilot, ChatGPT, Claude… L'IA transforme le quotidien des développeurs. Gain de productivité, nouveaux risques, avenir du métier.</p>
+        <div class="veille-footer">
+          <div class="veille-tags-mini">
+            <span class="a-tag">Copilot</span><span class="a-tag">LLM</span><span class="ptag">IA générative</span>
+          </div>
+          <span class="veille-cta">Lire la veille →</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="sec-label">06 — Me joindre</div>
+    <h2>Me <span class="accent">Contacter</span></h2>
+    <p class="muted" style="margin-bottom:2rem">Retrouvez-moi sur mes réseaux ou envoyez-moi un message.</p>
+    <div class="contact-grid">
+      <div>
+        <div class="block" style="margin-bottom:1rem">
+          <div class="block-h">Disponibilité</div>
+          <p style="font-size:13px;color:#9090a8;line-height:1.7;margin-bottom:10px">Étudiant en 2ème année de BTS SIO, ouvert aux opportunités.</p>
+          <span style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:500;color:#0F6E56;background:rgba(29,158,117,0.12);border:1px solid rgba(29,158,117,0.25);padding:4px 12px;border-radius:20px">
+            <span style="width:6px;height:6px;border-radius:50%;background:#1D9E75;display:inline-block"></span>Ouvert aux opportunités
+          </span>
+        </div>
+        <div class="cl-list">
+          <a class="cl" href="https://shorturl.at/zbdrD" target="_blank">
+            <div class="cl-ico">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="#e8e8f0"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </div>
+            <div><div class="cl-t">GitHub</div><div class="cl-s">Voir mes projets</div></div>
+          </a>
+          <div class="cl">
+            <div class="cl-ico">
+              <svg width="18" height="18" fill="none" stroke="#D85A30" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div><div class="cl-t">Email</div><div class="cl-s">aissa.jdaini.pro@gmail.com</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="form-card">
+        <div class="block-h" style="margin-bottom:1.25rem">Envoyer un message</div>
+        <div class="form-row-2">
+          <div class="fg"><label>Nom *</label><input id="fn" type="text" placeholder="Jean Dupont"></div>
+          <div class="fg"><label>Email *</label><input id="fe" type="email" placeholder="jean@mail.com"></div>
+        </div>
+        <div class="fg"><label>Sujet</label><input id="fs" type="text" placeholder="Objet du message"></div>
+        <div class="fg"><label>Message *</label><textarea id="fm" placeholder="Bonjour, je souhaite..."></textarea></div>
+        <button class="send" onclick="envoi()">Envoyer le message →</button>
+        <p id="ok">Message envoyé ! Aissa vous répondra très bientôt.</p>
+      </div>
+    </div>
+  </section>
+
+</div><!-- fin mainPage -->
+
+
+<!-- ══════════════════════════
+     VEILLE DÉTAIL : FRAMEWORKS
+══════════════════════════ -->
+<div class="page" id="page-frameworks">
+  <div class="detail-wrap">
+    <div class="detail-back" onclick="closeVeille()">← Retour au portfolio</div>
+    <div class="detail-header">
+      <div class="detail-label">Veille n°1 · Développement web</div>
+      <div class="detail-h1">L'essor des <span class="accent">frameworks JavaScript</span></div>
+      <p class="detail-intro">Les frameworks JavaScript ont profondément transformé le développement web moderne. Là où le JavaScript vanilla suffisait autrefois, des outils comme React, Vue.js ou Angular permettent aujourd'hui de créer des applications web complexes, rapides et maintenables.</p>
+    </div>
+    <div class="detail-body">
+      <div class="detail-block">
+        <div class="detail-block-title">Pourquoi ce sujet ?</div>
+        <div class="detail-points">
+          <div class="detail-point">En SLAM, le développement web est au cœur de la formation. Comprendre ces outils est devenu indispensable pour tout développeur.</div>
+          <div class="detail-point">Ces frameworks sont massivement utilisés en entreprise, comme j'ai pu le constater lors de mon stage chez TechElec Solutions.</div>
+          <div class="detail-point">React, Vue et Angular représentent aujourd'hui plus de 60% des offres d'emploi en développement front-end en France.</div>
+        </div>
+      </div>
+      <div class="detail-block">
+        <div class="detail-block-title">Les acteurs principaux</div>
+        <div class="detail-points">
+          <div class="detail-point"><strong>React</strong> (Meta, 2013) — le plus populaire, basé sur des composants réutilisables et un DOM virtuel. Très demandé sur le marché de l'emploi.</div>
+          <div class="detail-point"><strong>Vue.js</strong> (2014) — plus accessible pour les débutants, très apprécié en PME pour sa courbe d'apprentissage douce.</div>
+          <div class="detail-point"><strong>Angular</strong> (Google, 2016) — framework complet et structuré, privilégié pour les grandes applications d'entreprise.</div>
+          <div class="detail-point"><strong>Next.js / Nuxt.js</strong> — frameworks full-stack basés sur React et Vue, qui unifient front-end et back-end.</div>
+        </div>
+      </div>
+      <div class="detail-block">
+        <div class="detail-block-title">Tendances observées en 2024-2025</div>
+        <div class="detail-points">
+          <div class="detail-point">React domine le marché avec plus de 40% des offres d'emploi web en France selon le Stack Overflow Survey 2024.</div>
+          <div class="detail-point">Les composants serveur (React Server Components) gagnent du terrain pour améliorer les performances et le SEO.</div>
+          <div class="detail-point">L'essor du TypeScript : la majorité des nouveaux projets React et Angular l'adoptent pour fiabiliser le code.</div>
+          <div class="detail-point">Les micro-frontends permettent de diviser les grandes applications en modules indépendants, facilitant le travail en équipe.</div>
+        </div>
+      </div>
+      <div class="detail-block">
+        <div class="detail-block-title">Lien avec ma formation SLAM</div>
+        <div class="detail-points">
+          <div class="detail-point">Durant ma formation, j'ai travaillé sur JavaScript vanilla, ce qui m'a donné les bases pour comprendre ces frameworks.</div>
+          <div class="detail-point">Mon stage chez TechElec Solutions m'a confronté à du JavaScript pour améliorer les fonctionnalités du site e-commerce.</div>
+          <div class="detail-point">Cette veille m'a permis de comprendre vers quelles technologies me former pour être opérationnel en entreprise.</div>
+        </div>
+        <div class="detail-tags">
+          <span class="dtag">React</span><span class="dtag">Vue.js</span><span class="dtag">Angular</span><span class="dtag">Next.js</span>
+          <span class="dtag blue">JavaScript</span><span class="dtag blue">TypeScript</span><span class="dtag blue">Front-end</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════
+     VEILLE DÉTAIL : IA
+══════════════════════════ -->
+<div class="page" id="page-ia">
+  <div class="detail-wrap">
+    <div class="detail-back" onclick="closeVeille()">← Retour au portfolio</div>
+    <div class="detail-header">
+      <div class="detail-label">Veille n°2 · Intelligence Artificielle</div>
+      <div class="detail-h1">L'IA dans le <span class="accent">développement logiciel</span></div>
+      <p class="detail-intro">L'intelligence artificielle bouleverse le métier de développeur. Des outils comme GitHub Copilot ou ChatGPT assistent désormais les développeurs dans la rédaction de code, la détection de bugs et la documentation, soulevant des questions sur l'avenir du métier.</p>
+    </div>
+    <div class="detail-body">
+      <div class="detail-block">
+        <div class="detail-block-title">Pourquoi ce sujet ?</div>
+        <div class="detail-points">
+          <div class="detail-point">En tant que futur développeur, je suis directement concerné par ces outils qui changent les pratiques de travail au quotidien.</div>
+          <div class="detail-point">J'utilise moi-même des assistants IA pour m'aider dans mes projets de formation, ce qui m'a poussé à approfondir le sujet.</div>
+          <div class="detail-point">Cette révolution touche tous les langages que j'apprends : Python, PHP, JavaScript, C…</div>
+        </div>
+      </div>
+      <div class="detail-block">
+        <div class="detail-block-title">Les outils majeurs</div>
+        <div class="detail-points">
+          <div class="detail-point"><strong>GitHub Copilot</strong> — autocomplétion intelligente intégrée à VS Code, suggère du code en temps réel à partir du contexte.</div>
+          <div class="detail-point"><strong>ChatGPT / Claude</strong> — génération de code, explication de concepts complexes, aide au débogage et rédaction de documentation.</div>
+          <div class="detail-point"><strong>Tabnine</strong> — alternative à Copilot, appréciée pour son respect de la confidentialité du code.</div>
+          <div class="detail-point"><strong>Cursor</strong> — éditeur de code intégrant une IA native, permet de modifier des fichiers entiers en langage naturel.</div>
+        </div>
+      </div>
+      <div class="detail-block">
+        <div class="detail-block-title">Impacts et enjeux</div>
+        <div class="detail-points">
+          <div class="detail-point">Gain de productivité estimé entre 30% et 55% selon une étude GitHub de 2024 sur les développeurs utilisant Copilot.</div>
+          <div class="detail-point">Le développeur reste indispensable : l'IA ne remplace pas la logique métier, l'architecture ni la compréhension du besoin client.</div>
+          <div class="detail-point">Nouveaux risques : code généré sans compréhension, introduction de failles de sécurité non détectées, dépendance excessive.</div>
+          <div class="detail-point">Questions juridiques : propriété du code généré, droits d'auteur, données d'entraînement des modèles.</div>
+        </div>
+      </div>
+      <div class="detail-block">
+        <div class="detail-block-title">Lien avec ma formation SLAM</div>
+        <div class="detail-points">
+          <div class="detail-point">Lors de mon stage, j'ai utilisé des outils IA pour comprendre rapidement un ancien code PHP difficile à lire.</div>
+          <div class="detail-point">Cette veille m'a aidé à mieux utiliser ces outils de façon critique : vérifier le code généré, ne pas en dépendre aveuglément.</div>
+          <div class="detail-point">Les compétences humaines restent essentielles : comprendre ce qu'on code est plus important que jamais.</div>
+        </div>
+        <div class="detail-tags">
+          <span class="dtag">GitHub Copilot</span><span class="dtag">ChatGPT</span><span class="dtag">Claude</span>
+          <span class="dtag blue">LLM</span><span class="dtag blue">IA générative</span><span class="dtag blue">Productivité</span><span class="dtag blue">Sécurité</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script src="js/app.js"></script>
+</body>
+</html>
